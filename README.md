@@ -17,4 +17,4 @@ What I'm about:
 - Honest about how things get built: my projects are AI-assisted and the
   READMEs say so
 
-Currently learning: Python and machine learning fundamentals.
+Exploring what AI-assisted building can do - each project README says exactly how it was made and how well it measured.
