@@ -1,7 +1,7 @@
 # Hi, I'm Mohammed
 
-Security guard from Morocco with a background in electrical and industrial
-maintenance, learning AI and machine learning.
+From Morocco, with a background in electrical and industrial maintenance,
+learning AI and machine learning.
 
 **Featured project:** [Turbofan Engine RUL Predictor](https://github.com/Bousbiamohammed/turbofan-rul-predictor) -
 predictive-maintenance ML trained on NASA turbofan data, with a demo that
